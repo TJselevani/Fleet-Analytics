@@ -1,0 +1,45 @@
+# Ignore the virtual environment
+venv/
+.venv
+.venv/
+venv-pmdarima/
+.idea/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore Jupyter hidden files
+.jupyter/
+
+# Ignore compiled Python files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore the `testing` directory
+testing/
+
+# Ignore `files` if it exists
+files/
+json/
+old_files/
+scripts/
+logs/
+
+# Ignore `MAIN` if it's a file or directory
+MAIN/
+
+# Ignore data files
+data.txt
+
+# Ignore log files and temporary files
+*.log
+*.tmp
+*.swp
+
+# Ignore environment and dependency files
+.env
+*.env
+.DS_Store
+.vscode

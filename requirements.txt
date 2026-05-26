@@ -1,0 +1,27 @@
+# Core
+pandas>=2.0.0
+numpy>=1.24.0
+plotly>=5.18.0
+
+# Streamlit dashboard
+streamlit>=1.32.0
+
+# SQL analytics
+duckdb>=0.10.0
+
+# High-performance Polars engine
+polars>=0.20.0
+
+# Vehicle clustering
+scikit-learn>=1.4.0
+
+# Parquet support
+pyarrow>=15.0.0
+
+# Jupyter
+ipykernel>=6.0.0
+notebook>=7.0.0
+
+# Optional: advanced forecasting (drop-in for forecast_revenue)
+# prophet>=1.1.0
+# statsmodels>=0.14.0
