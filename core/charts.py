@@ -313,6 +313,8 @@ def build_full_dashboard(fa, output_path: str = "fleet_dashboard.html") -> str:
     Build a single self-contained HTML dashboard with all charts.
     Returns the output path.
     """
+    from datetime import datetime
+
     import plotly.io as pio
     from plotly.subplots import make_subplots
 

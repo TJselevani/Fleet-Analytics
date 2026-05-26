@@ -27,8 +27,12 @@ old_files/
 scripts/
 logs/
 
+.html
+
 # Ignore `MAIN` if it's a file or directory
 MAIN/
+exports/
+fleet_dashboard.html
 
 # Ignore data files
 data.txt
